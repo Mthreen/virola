@@ -373,9 +373,9 @@ Ganti `USERNAME-ANDA` dengan nama pengguna GitHub Anda.
 
 | Pesan | Solusi |
 |---|---|
-| `Please tell me who you are` | Jalankan `git config --global user.name "Nama Anda"` dan `git config --global user.email "email@anda.com"`, lalu ulangi commit. |
+| `Please tell me who you are` | Jalankan `git config --global user.name "Mthreen"` dan `git config --global user.email "mubaraqmuin@gmail.com"`, lalu ulangi commit. |
 | Diminta password saat push | GitHub tidak menerima password akun. Login melalui jendela browser yang muncul, atau buat *Personal Access Token* (Settings → Developer settings) dan pakai sebagai password. |
-| `remote origin already exists` | Jalankan `git remote set-url origin https://github.com/USERNAME-ANDA/virola.git`. |
+| `remote origin already exists` | Jalankan `git remote set-url origin https://github.com/Mthreen/virola.git`. |
 | `.env` ikut terunggah | Hapus dari repository: `git rm --cached .env`, commit, push. Lalu buat publishable key baru di Supabase sebagai langkah aman. |
 
 Untuk perubahan berikutnya cukup jalankan:
